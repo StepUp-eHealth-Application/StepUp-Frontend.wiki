@@ -7,3 +7,6 @@
 # FHIR
 - [HAPI FHIR Webseite](https://hapifhir.io)
 - [HAPI FHIR Dokumentation](https://hapifhir.io/hapi-fhir/docs/)
+
+# Discord
+- [Discord Notification Bot](https://docs.gitlab.com/ee/user/project/integrations/discord_notifications.html)
