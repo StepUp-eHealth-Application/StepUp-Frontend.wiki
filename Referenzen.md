@@ -10,3 +10,7 @@
 
 # Discord
 - [Discord Notification Bot](https://docs.gitlab.com/ee/user/project/integrations/discord_notifications.html)
+
+# Android
+- [Android Development for Beginners - Full Course (Part 1)](https://youtu.be/fis26HvvDII)
+- [Android Development for Beginners - Full Course (Part 2)](https://youtu.be/RcSHAkpwXAQ)
