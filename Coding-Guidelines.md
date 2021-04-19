@@ -1,4 +1,3 @@
-# Code Style
 Allgemein lässt sich sagen, dass in Englisch programmiert wird, sprich alle Bezeichner und Kommentare sind in Englisch zu verfassen.
 
 # Java Code Style
