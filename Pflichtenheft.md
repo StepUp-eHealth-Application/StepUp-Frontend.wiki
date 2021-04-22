@@ -9,11 +9,6 @@ Auftragnehmer:\
    Gruppe 1\
    Hochschule Kempten\
    Bahnhofstraße 61, 87435 Kempten (Allgäu)
-   
-# Versionen
-| **Version**  | **Datum**   | **Kommentar**   |**Status**  |
-|------------- |-----------  |---------------- |------------|
-| 1.0          | 05.04.2020    |Erster Entwurf   |draft     |
 
 # Inhaltsverzeichnis
 
