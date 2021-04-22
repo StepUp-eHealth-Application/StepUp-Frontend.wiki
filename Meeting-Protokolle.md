@@ -16,3 +16,32 @@
 - Arbeitsprojekte aufgeteilt
 - **Wöchendliche Meetings: Donnerstags, 15:45 Uhr**
 - Simon wird eine Whatsapp Gruppe erstellen
+
+# 22.04.2021 (15:45 Uhr - 16:35 Uhr)
+- Was wurde seit letztem mal gemacht:
+	- Jonathan und Fahri MR erstellt
+	- Daniel und Simon sind soweit fertig -> MR muss noch erstellt werden
+	- Ahmad macht es noch heute fertig
+- GitLab Discord Notifications fine tuning
+- Logo macht Simon (Issue erstellt)
+- Name soll jeder Vorschläge einbringen (Issue erstellt)
+- Wir verwenden Google's Material Design -> Design Guideline im Wiki soll Material Design verlinken
+- Wiki durchgegangen
+- Code Reviews für aktuelle Merge Requests machen damit diese gemerged werden können
+- Bis zum nächsten mal Use Case Diagramme
+- Neue Issues: 
+	- Pflichtenheft Template ins Wiki kopieren
+	- Zielbestimmung
+	- Produkteigenschaften und Produkteinsatz
+	- Nicht-funktionale Anforderungen
+	- Produktdaten
+	- Use Case Diagramm erstellen
+	- Name für unsere App
+	- Logo für unsere App
+- Neues Milestone: Pflichtenheft
+- Issues aufgeteilt:
+	- Jonathan: Nicht-funktionale Anforderungen, Name für unsere App
+	- Fahri: Use Case Diagramm erstellen, Name für unsere App
+	- Ahmad: Use Case Diagramm erstellen, Name für unsere App
+	- Simon: Name für unsere App, Logo für unsere App
+	- Daniel: Produktdaten, Name für unsere App
