@@ -17,3 +17,4 @@
 
 # Git
 - [Git Book](https://git-scm.com/book/de/v2)
+- [Learn Git In 15 Minutes (Video)](https://youtu.be/USjZcfj8yxE)
