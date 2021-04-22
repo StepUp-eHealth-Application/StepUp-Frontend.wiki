@@ -18,10 +18,12 @@
 - Simon wird eine Whatsapp Gruppe erstellen
 
 # 22.04.2021 (15:45 Uhr - 16:35 Uhr)
-- Was wurde seit letztem mal gemacht:
-	- Jonathan und Fahri MR erstellt
-	- Daniel und Simon sind soweit fertig -> MR muss noch erstellt werden
-	- Ahmad macht es noch heute fertig
+## Was wurde seit letztem mal gemacht:
+- Jonathan und Fahri MR erstellt
+- Daniel und Simon sind soweit fertig -> MR muss noch erstellt werden
+- Ahmad macht es noch heute fertig
+
+## Was während des Meetings gemacht wurde
 - GitLab Discord Notifications fine tuning
 - Logo macht Simon (Issue erstellt)
 - Name soll jeder Vorschläge einbringen (Issue erstellt)
