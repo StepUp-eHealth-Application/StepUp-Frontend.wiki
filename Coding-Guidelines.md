@@ -53,6 +53,6 @@ public class Foo {
 }
 ```
 
-# Anders, Verbesserungen & Änderungen
+# Verbesserungen & Änderungen
 - Verbesserungsvorschläge sind Wilkommen
 - Bei Änderungen sind schon Geschehene Pull Requests etc. nicht zu verändern.
