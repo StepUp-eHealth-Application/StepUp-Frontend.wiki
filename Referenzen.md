@@ -3,6 +3,7 @@
 - [UML Use Case Diagram Tutorial (Video)](https://youtu.be/zid-MVo7M-E)
 - [All About Use Case Diagrams - What is a Use Case Diagram, Use Case Diagram Tutorial, and More
  (Video)](https://youtu.be/Omp4RbHbB0s)
+- [Beispiel Pflichtenheft (Deutsch)](https://www.hni.uni-paderborn.de/fileadmin/Fachgruppen/Softwaretechnik/Lehre/SWTPra-SoPra/Vorlagen_Gute-Abgaben/Pflichtenheft_SoPra04_SS12.pdf)
 
 # Docker 
 - [Docker unter Windows installieren](https://docs.docker.com/docker-for-windows/install/)
