@@ -1,5 +1,8 @@
 # UML 
 - [Übersicht über UML Diagramme](https://www.infrasoft.at/images/downloads/uebersicht_der_uml_diagramme.pdf)
+- [UML Use Case Diagram Tutorial (Video)](https://youtu.be/zid-MVo7M-E)
+- [All About Use Case Diagrams - What is a Use Case Diagram, Use Case Diagram Tutorial, and More
+ (Video)](https://youtu.be/Omp4RbHbB0s)
 
 # Docker 
 - [Docker unter Windows installieren](https://docs.docker.com/docker-for-windows/install/)
