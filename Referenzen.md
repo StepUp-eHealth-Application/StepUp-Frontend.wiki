@@ -18,3 +18,8 @@
 # Git
 - [Git Book](https://git-scm.com/book/de/v2)
 - [Learn Git In 15 Minutes (Video)](https://youtu.be/USjZcfj8yxE)
+
+# Tools
+- Drawio Web App: https://app.diagrams.net
+- Drawio Binaries: https://github.com/jgraph/drawio-desktop/releases
+- https://developer.android.com/studio
