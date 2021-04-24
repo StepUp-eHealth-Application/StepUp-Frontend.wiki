@@ -66,6 +66,10 @@ Folgende Ziele werden bei dem neuen Produkt bewusst **nicht** verfolgt:
 
 Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen diesen abgebildet.
 
+![UseCaseDiagrams-Patienten_Use_Cases](uploads/218264852ff962356378b47626e58e1f/UseCaseDiagrams-Patienten_Use_Cases.png)
+
+![UseCaseDiagrams-Leistungserbringer_Use_Cases](uploads/deeeeca1990d76ce36797bc3865eed14/UseCaseDiagrams-Leistungserbringer_Use_Cases.png)
+
 ## Detailbeschreibung Use-Cases
 
 # /UC01/ Patientendaten eingeben
