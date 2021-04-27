@@ -42,23 +42,56 @@ Auftragnehmer:\
 Hier werden alle Kriterien beschreiben, die das Produkt können muss,
 damit es für den vorgegebenen Einsatzzweck verwendet werden kann.
 
+* Es muss mit der Anwendung möglich sein Patientendaten zu erfassen (Vorname, Nachname, Adresse, Geschlecht)
+* Es kann einen spezifischen FHIR-Server für den Datenaustausch spezifiziert werden
+* Ein entsprechender Patient kann mit den angegebenen Daten auf dem spezifizierten Server erstellt werden
+* Es muss möglich sein nach Patienten auf dem Server zu suchen (Suchkriterien sind mindestens: Vorname, Nachname, Adresse, Geschlecht)
+* Es erfolgt eine geeignete Darstellung der gefundenen Patienteninformationen
+* Es muss möglich sein den Patient Kontext zu setzen bzw. einen Patient auszuwählen
+* Es muss für den Anwender ersichtlich sein welcher der aktuelle Patient ist
+* Die Information des ausgewählten Patienten wird ausgegeben
+* Für den aktuellen Patient muss möglich sein Ziele für Gewicht und Schritte (24h), sowie einen Zeitpunkt anzugeben
+* Es muss möglich sein die Ziele zu verändern
+* Es muss möglich sein Beobachtungen zu Gewicht und Schritte (24h) hinzuzufügen
+* Es muss möglich sein für einen bestimmten Patient die definierten Ziele für Gewicht und Schritte (24h) auszugeben
+* Es muss möglich Gewicht und gelaufene Schritte von einem Patienten auszugeben.
+* Es wird angezeigt, ob die Ziele erreicht wurden und falls nicht, wie viel Prozent der Ziele erreicht wurden
+
 ## Wunschkriterien
 Hier werden alle Kriterien beschrieben, die das Produkt können sollte,
 um die Wünsche an das zu entwickelnde Produkt so gut wie möglich zu erfüllen.
+
+* Aus den Zielen und Beobachtungen für Gewicht und Schritte kann ein zusammenfassendes Dokument erstellt werden
+* Ein Arzt oder eine Ärztin kann als Leistungserbringer für einen Patienten angegeben werden
+* Der Leistungerbringer führt einige der Beobachtungen durch
+* Das Gerät mit dem die Beobachtungen durchgeführt wurden kann definiert und erfasst werden
+* Leistungserbringer und Geräte können dann als Suchkriterien verwendet werden
+* Man kann nach spezifischen Beobachtungen suchen, die bestimmten Kriterien erfüllen: z.B. das Ziel wurde erreicht bzw. nicht erreicht (oder zu einem bestimmten %-Wert), oder die Beobachtung erfolgte innerhalb eines bestimmten Zeitraums, usw
+* Eine automatisches Schrittracking per Sensoren
+* Verschlüsselung der lokalen Daten
+* Entschlüsselung der lokalen Daten per Fingerprint Sensor
+* Frontend und minimale Funktionalität über Smart Watch
 
 ## Abgrenzungskriterien
 
 Folgende Ziele werden bei dem neuen Produkt bewusst **nicht** verfolgt:
 
-# Produkteinsatz
+* Es sollen keine anderen Gesundheitsziele als Gelaufene Schritte innerhalb 24 Stunden und Gewicht getrackt werden
+* Es sollen keine aufwendigen Datenanalysen durchgeführt werden
+* Erfasste Daten dürfen nicht zu Marktanalysen oder Werbezwecken missbraucht werden
+* Es sollen keine Medizinischen oder Gesundheitlichen Tipps gegeben werden
+* Es sollen keine Medizinischen oder Gesundheitlichen Analysen durchgeführt werden
 
-## Anwendungsbereich
+## Produkteinsatz
+Dieses Produkt wird für Menschen entwickelt, welche mehr für ihre Gesundheit tun möchten. Es soll ihnen dabei helfen Gesundheitsziele, 
+wie das Einhalten eines Idealgewichts zu erreichen. Außerdem soll duch die Schritttracking-Funktion ein gesünderer Lebensstil angestrebt werden.
+Die Applikation ist für den 2. Gesundheitsmarkt bedacht und soll als Open Source Projekt für jeden Interessierten über den Google App Store
+zugänglich gemacht werden. Um auch Menschen den Zugang zur App zu ermöglichen, welche auf ihre Privatsphäre achten, wird die Applikation keine 
+Google APIs verwenden. Dies ermöglicht es, dass die App auch auf einem "degoogled"-Phone läuft. Zudem wird die App auf F-Droid angeboten werden.
+Da die App dazu verwendet wird Schritte zu tracken, muss man diese Applikation mobil, also überall wo man ist, verwenden können. 
 
 ## Glossar
-
-## Zielgruppen
-
-## Betriebsbedingungen
+* FHIR: Fast Healthcare Interoperability Resources
 
 # Funktionale Anforderungen
 
@@ -942,27 +975,59 @@ darf hier nichts mehr stehen!* &gt;
 
 ## Systemumgebung
 
-Hardwareumgebung
+### Harwareumgebung
+- Smartphone (Pixel 2):
+    - Octa Core ARM Prozessor (4 × 1.9 GHz)
+    - Sensoren mit denen man Schritte messen kann
+    - Adreno 540 GPU
+    - 4 GB RAM
+    - LTE, WLAN
+- Evtl. Smart Watch
+- FHIR Server (5$/mo Linode Server):
+    - 1GB RAM
+    - 1 Core CPU
+    - 25 GB Speicher
+    - 40 Gbps Network In
+    - 1000 Mbps Network Out 
 
-Softwareumgebung
+### Softwareumgebung
+- Betriebssystem: Android
+- Android 6.0 API Level 23 (Marshmallow)
+- Java Virtual Machine
+- Server, welcher die FHIR Spezifikation Version R4 benutzt
+- ggf. Degoogled Phone
+- App Store: Google Play oder F-Droid
 
-# Nicht-funktionale Anforderungen
+## Nicht-funktionale Anforderungen
 
-## Portability
+### Portability
+* Die App sollte auf allen gängigen Android geräten laufen
 
-## Maintainability
+### Maintainability
+* Die App muss so programmiert werden, dass es auf zukunftigen Androidversionen weiterhin lauffähig ist
+* Kurzfristige Server-/Internetausfälle sollen auf den einzelnen Nutzer keine Auswirkungen haben, wenn er dass System während des Ausfalls nicht aktiv benutzt
 
-## Reliability
+### Reliability
+* Das System darf unter Normalbedingungen nicht abstüren oder überlasten
 
-## Benutzbarkeit
+### Benutzbarkeit
+* Die Oberfläche sollte so intuitiv wie möglich gestaltet werden
+* Unklare Bedienungsmöglichkeiten sollten erklärt werden
 
-## Effizienz
+### Effizienz
+* Der Ressourcenverbrauch der App muss überschaubar sein
+* Der Nutzer sollte nicht unverhältnissmäßig lange auf Antworten des Systems warten müssen
 
-## Wartbarkeit und Portierung
+### Wartbarkeit und Portierung
+* Der Code der App, sollte einfach Wartbar und abänderbar sein
 
-## Sicherheitsanforderungen
+### Sicherheitsanforderungen
+* Es soll möglich sein mit dem FHIR Server per HTTPS zu kommunizieren
 
-## Normen und gesetzliche Anforderungen
+# Produktdaten
+Welche Benutzerdaten speichert das System?
+
+# Ergänzungen
 
 # Produktdaten
 Welche Benutzerdaten speichert das System?
