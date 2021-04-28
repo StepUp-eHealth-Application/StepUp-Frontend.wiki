@@ -9,6 +9,11 @@
 - [Docker unter Windows installieren](https://docs.docker.com/docker-for-windows/install/)
 
 # FHIR
+- [The FHIR specification](https://www.hl7.org/fhir/)
+- [FHIR tutorials](https://fhir-drills.github.io/index.html)
+- [FHIR DevDays](https://www.devdays.com)
+- [HAP-FHIR Server (R4)](http://hapi.fhir.org/baseR4/metadata)
+- [Liste der verfügbaren FHIR-Test-Server](https://confluence.hl7.org/display/FHIR/Public+Test+Servers)
 - [HAPI FHIR Webseite](https://hapifhir.io)
 - [HAPI FHIR Dokumentation](https://hapifhir.io/hapi-fhir/docs/)
 
@@ -27,3 +32,4 @@
 - Drawio Web App: https://app.diagrams.net
 - Drawio Binaries: https://github.com/jgraph/drawio-desktop/releases
 - https://developer.android.com/studio
+- [Postman](https://www.postman.com/downloads/)
