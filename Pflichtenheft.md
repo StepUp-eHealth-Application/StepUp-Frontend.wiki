@@ -1,11 +1,11 @@
-Projekt: E-Health Gesundheitsziele Tracking
+**Projekt:** E-Health Gesundheitsziele Tracking
 
-Auftraggeber:\
+**Auftraggeber:**\
    Grundlagen von eHealth\
    Hochschule Kempten\
    Bahnhofstraße 61, 87435 Kempten (Allgäu)
 
-Auftragnehmer:\
+**Auftragnehmer:**\
    Gruppe 1\
    Hochschule Kempten\
    Bahnhofstraße 61, 87435 Kempten (Allgäu)
@@ -481,7 +481,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**:
 * 19.04.2021; Jonathan Hilscher; Use Case angelegt
 
-# /UC12/ Beobachtungen zu einem Gesunheitsziel erfassen
+# /UC12/ Beobachtungen zu einem Gesundheitsziel erfassen
 
 ## Übersicht
 
@@ -675,7 +675,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**:
 * 22.04.2021; Simon Adler; Use Case angelegt
 
-# /UC17.1/ Diagnosegerät hinzufügen
+# /UC17.1/ Diagnosegerät hinzufügen (Optional)
 
 ## Übersicht
 
@@ -719,7 +719,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 * 17.04.2021; Fahri Korkmaz; Punkt 4 zu Essentielle Schritte und Ausnahmen hinzugefügt
 * 17.04.2021; Fahri Korkmaz; Art der Patientendaten hinzugefügt
 
-# /UC17.2/ Diagnosegerät auswählen
+# /UC17.2/ Diagnosegerät auswählen (Optional)
 
 ## Übersicht
 
@@ -764,7 +764,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 * 17.04.2021; Fahri Korkmaz; Use Case angelegt
 * 17.04.2021; Fahri Korkmaz; Art der Patientendaten hinzugefügt
 
-# /UC18.1/ Suche nach Leistungserbringer
+# /UC18.1/ Suche nach Leistungserbringer (Optional)
 
 ## Übersicht
 
@@ -804,7 +804,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**
 * 17.04.2021; Fahri Korkmaz; Use Case angelegt
 
-# /UC18.2/ Suche nach Gerät
+# /UC18.2/ Suche nach Gerät (Optional)
 
 ## Übersicht
 
@@ -844,7 +844,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 **Änderungshistorie**
 * 17.04.2021; Fahri Korkmaz; Use Case angelegt
 
-# /UC19.1/ Suche nach Beobachtungen die das Ziel erreichen
+# /UC19.1/ Suche nach Beobachtungen die das Ziel erreichen (Optional)
 
 ## Übersicht
 
@@ -884,7 +884,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 * 17.04.2021; Fahri Korkmaz; Use Case angelegt
 * 17.04.2021; Fahri Korkmaz; Überflüssige Ausnahme zu 4. gelöscht
 
-# /UC19.2/ Suche nach Beobachtungen die das Ziel nicht erreichen
+# /UC19.2/ Suche nach Beobachtungen die das Ziel nicht erreichen (Optional)
 
 ## Übersicht
 
@@ -925,7 +925,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 * 17.04.2021; Fahri Korkmaz; Use Case angelegt
 * 17.04.2021; Fahri Korkmaz; Fix Typo
 
-# /UC19.3/ Suche nach Beobachtungen in einem bestimmten Zeitraum
+# /UC19.3/ Suche nach Beobachtungen in einem bestimmten Zeitraum (Optional)
 
 ## Übersicht
 
@@ -1023,11 +1023,6 @@ darf hier nichts mehr stehen!* &gt;
 
 ### Sicherheitsanforderungen
 * Es soll möglich sein mit dem FHIR Server per HTTPS zu kommunizieren
-
-# Produktdaten
-Welche Benutzerdaten speichert das System?
-
-# Ergänzungen
 
 # Produktdaten
 Welche Benutzerdaten speichert das System?
