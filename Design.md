@@ -3,7 +3,7 @@
 ## Name: StepUp
 
 ## Logo:
-![Logo](uploads/fadb1a786c258004f49b6234e28e1108/Logo.png)
+![logo_preview](uploads/050b5d1789545c77f33816f08822a257/logo_preview.png)
 
 # Design Guidelines
 Das Design sollte an die Google Material Design Guidelines angepasst werden.
