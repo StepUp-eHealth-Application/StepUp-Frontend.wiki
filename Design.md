@@ -1,28 +1,34 @@
-# Name und Logo
+# App Design
 
-## Name:
-StepUp
+## Name: StepUp
 
 ## Logo:
-![Logo_entwurf_1-1](uploads/28669f9f91b2a729cc175fb4e554e7bc/Logo_entwurf_1-1.jpg)
+![Logo](uploads/fadb1a786c258004f49b6234e28e1108/Logo.png)
 
-# Guideline
+# Design Guidelines
 Das Design sollte an die Google Material Design Guidelines angepasst werden.
 
 ## Farbpalette
 
-### Primärfarbe #XXXXXX
-- Anwendungen ergänzen
+### Primärfarbe #194863
+Mögliche Anwendungen:
+- Titel
+- Hauptüberschriften
+- Kopfleiste
+- Symbole
+- Hervorhebungen
 
-### Sekundärfarbe #XXXXXX
-- Anwendungen ergänzen
+### Sekundärfarbe #B5ED1D
+Mögliche Anwendungen:
+- Unterüberschriften
+- Bedienfelder
+- Hervorhebungen
 
-### Tertiärfarbe #XXXXXX
-- Abschwächung
-- Formatierungslinien
-- ...
+### Tertiärfarbe #DCDCDC
+- Abschwächung/Ausblendung
+- Formatierungs-/Begrenzungslinien
 
-## Beschreibung
+## GUI Guidelines
 Die Guidelines sind [hier](https://material.io/design) beschrieben.
 
 - Android getting started: https://material.io/develop/android/docs/getting-started
