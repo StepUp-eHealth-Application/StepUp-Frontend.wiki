@@ -1049,9 +1049,8 @@ Welche Benutzerdaten speichert das System?
 ### Für den Leistungserbringer
 - Activity mit der man nach Patienten suchen kann (UC05, UC06) und darüber den Kontext setzen kann (UC07, UC08)
 
-
 ## Logo
-![image](uploads/216bf002cac9ddb424dd017583354613/image.png)
+![Logo](uploads/0b9abe06689979756e45499c5a3b6c96/Logo.png)
 
 ## Name
 Der Name der App wird lauten: **StepUp**
