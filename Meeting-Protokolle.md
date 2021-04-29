@@ -47,3 +47,21 @@
 	- Ahmad: Use Case Diagramm erstellen, Name für unsere App
 	- Simon: Name für unsere App, Logo für unsere App
 	- Daniel: Produktdaten, Name für unsere App
+
+# 29.04.21 (15:45 Uhr - 16:33 Uhr)
+
+## Was wurde seit letztem mal gemacht?
+    - Daniel: Produktdaten -> Muss noch überarbeitet und gemerged werden
+    - Simon: Namensvorschläge
+    - Ahmad & Fahri: Use Case Diagramme erstellt und ins Pflichtenheft kopiert
+    - Fahri: Activities (werden noch ins Pflichtenheft kopiert), Produkteigenschaften und Produkteinsatz, Zielbestimmung 
+    - Jonathan: Nicht-funktionale Anforderungen
+
+## Was wurde während des Meetings besprochen
+- Neuer Name: StepUp
+- Neues Logo: 1.1 (siehe Wiki)
+- Approves auf 1 runtergesetzt
+- Neue Issues erstellt: Mock-Up Issues
+- Jeder sucht sich Mock-Up Issues aus und bearbeitet diese Selbstständig
+- Mock-Ups werden in Android Studio gemacht
+- Android Studio Projekt wird von Fahri erstellt
