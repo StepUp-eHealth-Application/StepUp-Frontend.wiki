@@ -51,11 +51,11 @@
 # 29.04.21 (15:45 Uhr - 16:33 Uhr)
 
 ## Was wurde seit letztem mal gemacht?
-    - Daniel: Produktdaten -> Muss noch überarbeitet und gemerged werden
-    - Simon: Namensvorschläge
-    - Ahmad & Fahri: Use Case Diagramme erstellt und ins Pflichtenheft kopiert
-    - Fahri: Activities (werden noch ins Pflichtenheft kopiert), Produkteigenschaften und Produkteinsatz, Zielbestimmung 
-    - Jonathan: Nicht-funktionale Anforderungen
+- Daniel: Produktdaten -> Muss noch überarbeitet und gemerged werden
+- Simon: Namensvorschläge
+- Ahmad & Fahri: Use Case Diagramme erstellt und ins Pflichtenheft kopiert
+- Fahri: Activities (werden noch ins Pflichtenheft kopiert), Produkteigenschaften und Produkteinsatz, Zielbestimmung 
+- Jonathan: Nicht-funktionale Anforderungen
 
 ## Was wurde während des Meetings besprochen
 - Neuer Name: StepUp
