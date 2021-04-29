@@ -6,7 +6,7 @@ Hier findet ihr Dokumentation zu unserer Software.
 
 # Informationen für Entwickler
 - [Coding Guidelines](Coding-Guidelines)
-- [Design Guidelines](Design-Guidelines)
+- [Design](Design)
 - [Git Konventionen](Git-Konventionen)
 - [Meeting Protokolle](Meeting-Protokolle)
 - [Referenzen](Referenzen)
