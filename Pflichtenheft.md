@@ -3,12 +3,14 @@
 **Auftraggeber:**\
    Grundlagen von eHealth\
    Hochschule Kempten\
-   Bahnhofstraße 61, 87435 Kempten (Allgäu)
+   Bahnhofstraße 61\
+87435 Kempten (Allgäu)
 
 **Auftragnehmer:**\
    Gruppe 1\
    Hochschule Kempten\
-   Bahnhofstraße 61, 87435 Kempten (Allgäu)
+   Bahnhofstraße 61\
+87435 Kempten (Allgäu)
 
 # Inhaltsverzeichnis
 
@@ -39,7 +41,7 @@
 
 ## Musskriterien
 
-Hier werden alle Kriterien beschreiben, die das Produkt können muss,
+Hier werden alle Kriterien beschrieben, die das Produkt können muss,
 damit es für den vorgegebenen Einsatzzweck verwendet werden kann.
 
 * Es muss mit der Anwendung möglich sein Patientendaten zu erfassen (Vorname, Nachname, Adresse, Geschlecht)
@@ -54,7 +56,7 @@ damit es für den vorgegebenen Einsatzzweck verwendet werden kann.
 * Es muss möglich sein die Ziele zu verändern
 * Es muss möglich sein Beobachtungen zu Gewicht und Schritte (24h) hinzuzufügen
 * Es muss möglich sein für einen bestimmten Patient die definierten Ziele für Gewicht und Schritte (24h) auszugeben
-* Es muss möglich Gewicht und gelaufene Schritte von einem Patienten auszugeben.
+* Es muss möglich sein Gewicht und gelaufene Schritte von einem Patienten auszugeben.
 * Es wird angezeigt, ob die Ziele erreicht wurden und falls nicht, wie viel Prozent der Ziele erreicht wurden
 
 ## Wunschkriterien
@@ -188,6 +190,7 @@ Im nachfolgenden Diagramm sind alle Use Cases, Nutzer und Beziehungen zwischen d
 ## Detailbeschreibung
 
 **Kurzbeschreibung**: Ein Patient verwendet spezifischen FHIR-Server und tauscht Daten mit anderen Leistungserbringern aus, wie zum Beispiel(KIS,PVS,LIMS,RIs...usw)
+
 **Akteure**:
 * Patient
 * FHIR Server
@@ -1076,4 +1079,4 @@ Welche Benutzerdaten speichert das System?
 ![Logo](uploads/0b9abe06689979756e45499c5a3b6c96/Logo.png)
 
 ## Name
-Der Name der App wird lauten: **StepUp**
+Der Name der App wird **StepUp** lauten
