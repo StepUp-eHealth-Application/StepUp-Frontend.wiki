@@ -5,6 +5,7 @@ Hier findet ihr Dokumentation zu unserer Software.
 - [Pflichtenheft](Pflichtenheft)
 
 # Informationen für Entwickler
+- [Getting-Started](Getting-Started)
 - [Coding Guidelines](Coding-Guidelines)
 - [Design](Design)
 - [Git Konventionen](Git-Konventionen)
