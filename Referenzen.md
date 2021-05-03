@@ -23,6 +23,8 @@
 # Android
 - [Android Development for Beginners - Full Course (Part 1)](https://youtu.be/fis26HvvDII)
 - [Android Development for Beginners - Full Course (Part 2)](https://youtu.be/RcSHAkpwXAQ)
+- [Install Android Studio](https://developer.android.com/studio/install)
+- [Create and manage virtual devices](https://developer.android.com/studio/run/managing-avds)
 
 # Git
 - [Git Book](https://git-scm.com/book/de/v2)
