@@ -68,15 +68,34 @@
 
 # 06.05.21 (15:45 Uhr - 16:19)
 
-**Was wurde gemacht?**
+## Was wurde gemacht?
 - Fahri: 2 MR erstellt für Patientendaten und Diagnosegerät
 - Ahmad: Probleme mit Android Studio
 - Daniel: Einarbeitung in Android Studio und Mock Ups
 - Jonathan: Android Studio aufgesetzt
 
-**Was wurde während des Meetings besprochen:**
+## Was wurde während des Meetings besprochen:
 - Pflichtenheft wurde an Herr Mayoral verschickt, aber noch keine Antwort
 - Pipeline wurde eingerichtet konnte aber nicht zur Ausführung gebracht werden, da es keine Runner gibt
 - Meilenstein: Graphische Benutzeroberfläche bis zum 13.05.21
 - Aufgaben weiter bearbeiten bis zum nächsten Donnerstag -> Keine neuen Aufgaben erstellt
 - Theme: Dunkleres Grün als Primärfarbe (#90d61d). Blau als Sekundärfarbe (#194863)
+
+# 12.05.21 (12:00 Uhr - 13:00 Uhr)
+
+## Was wurde bis zum Meeting gemacht?
+- Ahmad: Mock-Ups werden in Axure gemacht. Weiteres Mock-Up wird noch gemacht
+- Daniel: Implementierung in Android Studio wird gerade gemacht
+- Simon: Startmenü/Rollenmenü ist fertig, Hauptmenü + Startmenü ist noch in Arbeit
+- Jonathan: Implementierung in Android Studio angefangen. Gesundheitsziele setzten ist fertig.
+- Fahri: docker-compose für FHIR server erstellt, Einstellungen Activity erstellt
+
+## Was wurde während des Meetings besprochen:
+- neue docker-compose vorgestellt
+- Merge von dev nach master
+- Email Antwort:
+	- FHIR Server wird nicht gemietet. Sondern ist nur als Referenz gedacht
+	- Usability Test nach Normen "IEC 62366-1:2015" bzw. "FDA Human Factors Guidances" wird als optionales Arbeitspaket hinzugefügt
+	- Raspi wird nicht benötigt
+- Neue Arbeitspakete erstellt: Schnittstelle, Business Logik
+- UI Milestone um 1 Woche verlängert
