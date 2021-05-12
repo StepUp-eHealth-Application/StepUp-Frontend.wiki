@@ -1014,7 +1014,7 @@ darf hier nichts mehr stehen!* &gt;
 * Das System darf unter Normalbedingungen nicht abstüren oder überlasten
 
 ### Benutzbarkeit
-* Die Oberfläche sollte so intuitiv wie möglich gestaltet werden
+* Die Oberfläche sollte so intuitiv wie möglich gestaltet werden (Optional nach Normen "IEC 62366-1:2015" bzw. "FDA Human Factors Guidances")
 * Unklare Bedienungsmöglichkeiten sollten erklärt werden
 
 ### Effizienz
