@@ -73,6 +73,7 @@ um die Wünsche an das zu entwickelnde Produkt so gut wie möglich zu erfüllen.
 * Verschlüsselung der lokalen Daten
 * Entschlüsselung der lokalen Daten per Fingerprint Sensor
 * Frontend und minimale Funktionalität über Smart Watch
+* Usability nach Normen "IEC 62366-1:2015" bzw. "FDA Human Factors Guidances"
 
 ## Abgrenzungskriterien
 
