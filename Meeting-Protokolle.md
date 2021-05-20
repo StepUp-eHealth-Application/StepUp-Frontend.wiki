@@ -99,3 +99,20 @@
 	- Raspi wird nicht benötigt
 - Neue Arbeitspakete erstellt: Schnittstelle, Business Logik
 - UI Milestone um 1 Woche verlängert
+
+# 20.05.21 (15:45 Uhr - 16:45 Uhr)
+
+## Was wurde gemacht:
+- Daniel: MockUp fast fertig; MR wird bald erstellt
+- Fahri: Einstellungen, Patientendaten anzeigen, Zusammenfassung erstellen
+- Jonathan: Gesundheitsziele erstellen/ändern, Beobachtung erfassen Activities erstellt und gemerged
+- Simon: Rolle wählen, Hautpmenü, Suchmenü erstellt und MR erstellt
+- Ahmad: Patientdaten anzeigen, Zusammenfassung Mockup erstellt
+
+## Was wurde während des Meetings gemacht:
+- Schnittstellen definiert
+- Offenen MR für die Benutzeroberfläche bearbeitet
+- Merge von Dev nach Master
+- Issues geclosed
+- Wir gehen zum Milestone "Implementierung" über
+- Jeder nimmt sich neue Issues nach eingenem Ermessen
