@@ -1,0 +1,20 @@
+# Technolgien
+- Programmiersprache: Java
+- Build Tool: Maven
+- Framework: Spring Boot
+
+# Getting Started
+Der Code für das Backend befindet sich im Repository unter `stepupbackend`. Um für das Backend zu entwickelt, wird IntelliJ empfohlen. Folgende Schritte sind nötig, um eine Entwicklungsumgebung aufzusetzen. 
+
+1. Öffne das Projekt in IntelliJ
+![image](uploads/8b000756e82480975ecf7c11ef177e24/image.png)
+
+2. Warte bis alle Abhängigkeiten durch die IDE aufgelöst wurden
+
+3. Nun kannst du mit dem Code beginnen. Alternativ kannst du das Backend über den "Play" Button starten. Nach dem Start sollte der Server Standardmäßig auf Port 8080 laufen
+![image](uploads/fc2310ef620603731bab8bff41ad99a2/image.png)
+
+# Swagger UI
+Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8080/swagger-ui.html in einem Webbrowser deiner Wahl öffnest.
+
+![image](uploads/e0f6f76a4d5368ca28f74be908b89db0/image.png)
