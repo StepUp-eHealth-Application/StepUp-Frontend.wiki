@@ -116,3 +116,17 @@
 - Issues geclosed
 - Wir gehen zum Milestone "Implementierung" über
 - Jeder nimmt sich neue Issues nach eingenem Ermessen
+
+# 27.05.2021 (15:45 Uhr - 16:10 Uhr)
+
+## Was wurde gemacht:
+- Daniel: Mockup Angepasst, MR erstellt
+- Fahri: Einstellungen Activity programmiert, Diagnosegerät erstellen angefangen aber auf ein Problem gestoßen mit der FHIR Library
+- Jonathan: Patientendaten eingeben und abspeichern angefangen
+- Simon: Nichts, weil Seminar Vortrag
+
+## Was wurde während des Meetings besprochen:
+- Eventuell wird ein Backend benötigt, dass die FHIR Logik übernimmt
+- Backend wird eine REST Schnittstelle besitzen, welche die Daten aus der Andrdoid App entgegen nimmt
+- FHIR Client und Preference Class benötigen Activity
+- Merge von Development nach Master: Änderungen FHIR Client und Preferences Class, Beobachtungen suchen, Einstellungen Logik
