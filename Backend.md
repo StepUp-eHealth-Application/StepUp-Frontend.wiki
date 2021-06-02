@@ -15,7 +15,7 @@ Der Code für das Backend befindet sich im Repository unter `stepupbackend`. Um 
 ![image](uploads/fc2310ef620603731bab8bff41ad99a2/image.png)
 
 # Swagger UI und API Dokumentation
-Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8080/swagger-ui.html in einem Webbrowser deiner Wahl öffnest.
+Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8000/swagger-ui.html in einem Webbrowser deiner Wahl öffnest.
 
 ![image](uploads/e0f6f76a4d5368ca28f74be908b89db0/image.png)
 
