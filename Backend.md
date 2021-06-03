@@ -7,7 +7,7 @@
 Der Code für das Backend befindet sich im Repository unter `stepupbackend`. Um für das Backend zu entwickelt, wird IntelliJ empfohlen. Folgende Schritte sind nötig, um eine Entwicklungsumgebung aufzusetzen. 
 
 1. Öffne das Projekt in IntelliJ
-![image](uploads/8b000756e82480975ecf7c11ef177e24/image.png)
+![image](uploads/5b5248b8408513456fd5c27132c9975a/image.png)
 
 2. Warte bis alle Abhängigkeiten durch die IDE aufgelöst wurden
 
