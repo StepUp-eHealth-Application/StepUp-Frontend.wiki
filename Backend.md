@@ -1,4 +1,4 @@
-# Technolgien
+# Technologien
 - Programmiersprache: Java 11
 - Build Tool: Maven
 - Framework: Spring Boot
