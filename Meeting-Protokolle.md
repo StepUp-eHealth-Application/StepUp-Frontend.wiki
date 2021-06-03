@@ -130,3 +130,17 @@
 - Backend wird eine REST Schnittstelle besitzen, welche die Daten aus der Andrdoid App entgegen nimmt
 - FHIR Client und Preference Class benötigen Activity
 - Merge von Development nach Master: Änderungen FHIR Client und Preferences Class, Beobachtungen suchen, Einstellungen Logik
+
+# 03.06.2021 (15:45 - 16:15)
+
+## Was wurde gemacht:
+- Ahmad: Packetdiagramm für Backend erstellen
+- Daniel: Einarbeiten
+- Fahri: Meist Backend Features implementiert; 2 Activities
+- Jonathan: Patientendaten eingeben und abspeichern -> Wird noch ausgebessert werden; Gesundheitsziele setzen Activity angefangen
+- Simon: Hauptmenü begonnen
+
+## Was wurde während des Meetings besprochen:
+- Offene MRs angeschaut
+- Merge von Dev nach Master
+- Backend wurde vorgestellt
