@@ -144,3 +144,18 @@
 - Offene MRs angeschaut
 - Merge von Dev nach Master
 - Backend wurde vorgestellt
+
+# Meeting 10.06.21 (15:45 Uhr - 16:31 Uhr)
+
+## Was haben wir gemacht:
+- Ahmad: Packet Diagramm erstellt
+- Daniel: Beobachtungen und Gesundheitsziele Anzeigen Activity; Wird am Wocheende weiter gemacht
+- Jonathan: Gesundheitsziele setzen ist fast fertig, Gesundheitsziele ändern hängt von Gesundheitsziele ändern ab
+- Simon: Hauptmenüs verknüpft
+- Fahri: Patient suchen im Backend, Bug fix Backend
+
+## Was wurde während des Meetings gemacht:
+- Wechsel zu Gesundheitsziele ändern wird Option 2 genommen
+- Backend: Goal per ID zurückliefern, Oberservation per ID zurückliefern
+- Tickets für User Manual / Dokumentation erstellt
+- Preference helper funktion zum laden der patient ID
