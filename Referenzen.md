@@ -32,7 +32,9 @@
 - [Learn Git In 15 Minutes (Video)](https://youtu.be/USjZcfj8yxE)
 
 # Tools
-- Drawio Web App: https://app.diagrams.net
-- Drawio Binaries: https://github.com/jgraph/drawio-desktop/releases
+- [Drawio Web App](https://app.diagrams.net)
+- [Drawio Binaries](https://github.com/jgraph/drawio-desktop/releases)
 - https://developer.android.com/studio
 - [Postman](https://www.postman.com/downloads/)
+- [IntelliJ Download Link](https://www.jetbrains.com/idea/download/#section=windows)
+- [Docker](https://www.docker.com)
