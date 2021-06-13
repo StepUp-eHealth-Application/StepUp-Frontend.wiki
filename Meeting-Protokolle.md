@@ -150,7 +150,7 @@
 ## Was haben wir gemacht:
 - Ahmad: Packet Diagramm erstellt
 - Daniel: Beobachtungen und Gesundheitsziele Anzeigen Activity; Wird am Wocheende weiter gemacht
-- Jonathan: Gesundheitsziele setzen ist fast fertig, Gesundheitsziele ändern hängt von Gesundheitsziele ändern ab
+- Jonathan: Gesundheitsziele setzen ist fast fertig, Gesundheitsziele ändern hängt von Gesundheitsziele anzeigen ab
 - Simon: Hauptmenüs verknüpft
 - Fahri: Patient suchen im Backend, Bug fix Backend
 
