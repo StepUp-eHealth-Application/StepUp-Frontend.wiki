@@ -1,4 +1,4 @@
-Willkommen zu unserem Wiki!
+Willkommen zum StepUp Wiki!
 Hier findet ihr Dokumentation zu unserer Software.
 
 # Informationen für Interessierte
