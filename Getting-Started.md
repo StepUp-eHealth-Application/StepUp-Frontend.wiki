@@ -28,6 +28,6 @@ git clone https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_
 
 ![image](uploads/456203e443210431e82d46f8e8d0611f/image.png)
 
-4. Nun kann das Projekt über den "Play" Button gestartet werden. Voraussetzung hierfür ist, dass man ein Smartphone Emulator installiert hat, welches mindestens die Android API Version 28 besitzt
+4. Nun kann das Projekt über den "Play" Button gestartet werden. Voraussetzung hierfür ist, dass man ein Smartphone Emulator installiert hat, welches mindestens die Android API Version 28 besitzt. Alternativ kann auch das eigene Smartphone verwendet werden.
 
 ![image](uploads/77ce044d10966e833f84f04b857b02a5/image.png)
