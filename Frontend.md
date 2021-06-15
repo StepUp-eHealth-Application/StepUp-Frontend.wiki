@@ -4,7 +4,7 @@
 - Android Gerät mit mindestens Android API 28 (Codename: Marshmallow) (Guide: https://developer.android.com/studio/run/managing-avds)
 - FHIR Server
 
-# Projekt klonen
+# Getting Started
 
 Navigiere in ein Verzeichnis deiner Wahl und klone das Projekt mithilfe folgendes Kommandos:
 
@@ -31,3 +31,7 @@ git clone https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_
 4. Nun kann das Projekt über den "Play" Button gestartet werden. Voraussetzung hierfür ist, dass man ein Smartphone Emulator installiert hat, welches mindestens die Android API Version 28 besitzt. Alternativ kann auch das eigene Smartphone verwendet werden.
 
 ![image](uploads/77ce044d10966e833f84f04b857b02a5/image.png)
+
+# Package Diagramm
+
+![Package Diagram Frontend](uploads/86b6885381794682ad4dfd2742545035/Untitled_Workspace_2_.png)
