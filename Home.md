@@ -5,7 +5,7 @@ Hier findet ihr Dokumentation zu unserer Software.
 - [Pflichtenheft](Pflichtenheft)
 
 # Informationen für Entwickler
-- [Getting-Started](Getting-Started)
+- [Frontend](Frontend)
 - [Backend](Backend)
 - [Coding Guidelines](Coding-Guidelines)
 - [Design](Design)
