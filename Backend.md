@@ -20,3 +20,7 @@ Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8000/swag
 ![image](uploads/e0f6f76a4d5368ca28f74be908b89db0/image.png)
 
 Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist die OpenAPI Spezifikation Version 3.0 unter http://localhost:8000/api-docs erreichbar.
+
+# Package Diagramm
+
+![Package Diagram](uploads/72581a07b641e72adfeffa5dfb3e943f/Untitled_Workspace.png)
