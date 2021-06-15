@@ -16,6 +16,7 @@
 - [Liste der verfügbaren FHIR-Test-Server](https://confluence.hl7.org/display/FHIR/Public+Test+Servers)
 - [HAPI FHIR Webseite](https://hapifhir.io)
 - [HAPI FHIR Dokumentation](https://hapifhir.io/hapi-fhir/docs/)
+- [FHIR Server Docker](https://hub.docker.com/r/hapiproject/hapi) 
 
 # Discord
 - [Discord Notification Bot](https://docs.gitlab.com/ee/user/project/integrations/discord_notifications.html)
