@@ -21,6 +21,66 @@ Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8000/swag
 
 Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist die OpenAPI Spezifikation Version 3.0 unter http://localhost:8000/api-docs erreichbar.
 
+# API Endpoints
+
+## Goal Endpoint
+
+### PUT - /api/v1/goal/weight/{id}
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-17T15:14:13.599Z",
+  "weightGoal": 0
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-17T15:14:13.602Z",
+  "weightGoal": 0
+}
+```
+
+### PUT - /api/v1/goal/steps/{id}
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-17T15:16:45.795Z",
+  "stepsGoal": 0
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-17T15:16:45.797Z",
+  "stepsGoal": 0
+}
+```
+
 # Package Diagramm
 
 ![Package Diagram](uploads/72581a07b641e72adfeffa5dfb3e943f/Untitled_Workspace.png)
