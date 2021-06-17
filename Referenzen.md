@@ -39,3 +39,6 @@
 - [Postman](https://www.postman.com/downloads/)
 - [IntelliJ Download Link](https://www.jetbrains.com/idea/download/#section=windows)
 - [Docker](https://www.docker.com)
+- [Greenshot](https://getgreenshot.org)
+- [Flameshot](https://flameshot.org)
+- [Microsoft Snipping Tool](https://support.microsoft.com/en-us/windows/use-snipping-tool-to-capture-screenshots-00246869-1843-655f-f220-97299b865f6b)
