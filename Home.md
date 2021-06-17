@@ -1,10 +1,13 @@
 Willkommen zum StepUp Wiki!
 Hier findet ihr Dokumentation zu unserer Software.
 
-# Informationen für Interessierte
-- [Pflichtenheft](Pflichtenheft)
+# Informationen für Nutzer
+1. [Installationsanleitung](Installationsanleitung)
+2. [Konfiguration der App](Konfiguration-der-App)
+3. [Funktionalität / User-Manual](User-Manual)
 
 # Informationen für Entwickler
+- [Pflichtenheft](Pflichtenheft)
 - [Frontend](Frontend)
 - [Backend](Backend)
 - [Coding Guidelines](Coding-Guidelines)
