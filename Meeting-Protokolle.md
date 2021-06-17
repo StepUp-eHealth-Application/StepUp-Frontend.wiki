@@ -159,3 +159,34 @@
 - Backend: Goal per ID zurückliefern, Oberservation per ID zurückliefern
 - Tickets für User Manual / Dokumentation erstellt
 - Preference helper funktion zum laden der patient ID
+
+# 17.06.21 (15:45 Uhr - 16:23 Uhr)
+
+## Was wurde bis heute gemacht?
+- Ahmad: 2 Package Diagramme für Frontend und Backend erstellt; wurde auch schon gemerged;
+- Daniel: Verbindung mit Server fehlgeschlagen -> Gesundheitsziele konnte nicht erstellt werden
+- Jonathan: Gesundheitsziele setzen / ändern fertig; Menü verbessert (muss nochmal gemacht werden, weil falsche Activity)
+- Simon: Patientensuche angefangen; Gesundheitsziele anzeigen
+- Fahri: Backend erweitert / bugs gefixt; Patientensuche implementiert
+
+## Was wurde während des Meetings besprochen:
+- Dokumentation mit Bildern und Markdown unter `.docs/user-manual/<doku>` 
+- Merge von dev nach master
+- Email von Herr Mayoral durchgegangen
+- Requirements überprüft. Noch nicht erfüllt:
+	- Die Information des ausgewählten Patienten wird ausgegeben. (Activity ist erstellt. Fehlt im Menü)
+	- Für den aktuellen Patient muss möglich sein Gesundheitsziele zu setzen. Die Ziele bestehen aus einem numerischen Wert, der entsprechenden Einheit und dem Zeitpunkt der Zielsetzung. (Menü muss angepasst werden)
+	- Es muss möglich sein die Ziele zu verändern.
+	- Es muss möglich sein für einen bestimmten Patient die definierten Ziele auszugeben.
+	- Es muss möglich sein für die Kombination (Patient/Ziel) die erfassten Beobachtungen auszugeben. Die Beobachten werden von einer Beurteilung der Zielerreichung (Ziel erreicht Ja/Nein und ggf. % der Erreichung) begleitet.
+	- **Optional:** Eine graphische Darstellung der Ergebnisse (z.B. Fortschritt der erfassten Daten mit der Zeit) ist wünschenswert aber nicht zwingend.
+	- **Nächster Milestone:** Eine Dokumentation für die Installation, Inbetriebnahme sowie die Bedienung der Digitalen Gesundheitsanwendung ist erforderlich.
+	- **Optional (werden wir wahrscheinlich nicht machen):** Die Patienten haben einen Arzt/Ärztin und der Leistungserbringer führen einige der Beobachtung durch.
+	- **Optional (werden wir nicht machen):** Leistungserbringer und Geräte können dann als Suchkriterien verwendet werden
+	- **Optional (werden wir nicht machen):** Man kann nach spezifischen Beobachtungen suchen, die bestimmten Kriterien erfüllen: z.B. das Ziel wurde erreicht bzw. nicht erreicht (oder zu einem bestimmten %-Wert), oder die Beobachtung erfolgte innerhalb eines bestimmten Zeitraums, usw.
+- Branches löschen angefangen -> wird von Fahri weitergemacht
+
+## Was wird bis nächstes mal erledigt?
+- Fahri: Dockerfile für Backend erstellen; Beta Release; Beta Release prüfen; Installationsanleitung
+- Ahmad: API Endpoints dokumentieren
+- Der Rest: User Manual erstellen
