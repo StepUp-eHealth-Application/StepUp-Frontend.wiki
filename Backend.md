@@ -256,6 +256,586 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 }
 ```
 
+## Settings Endpoint
+
+### Post - /api/v1/settings/fhirserver
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+ "fhirUrl": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+ "fhirUrl": "string"
+}
+```
+
+### GET - /api/v1/settings/
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "fhirUrl": "string"
+}
+```
+## Patient Endpoint
+
+### GET - /api/v1/patient
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+    "firstName": "string",
+    "lastName": "string",
+    "gender": "string",
+    "street": "string",
+    "postalCode": "string",
+    "city": "string",
+    "country": "string",
+    "fhirServer": "string",
+    "id": "string",
+    "displayAddress": "string"
+}
+```
+
+### Post - /api/v1/patient
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+   "firstName": "string",
+  "lastName": "string",
+  "gender": "string",
+  "street": "string",
+  "postalCode": "string",
+  "city": "string",
+  "country": "string",
+  "fhirServer": "string",
+  "id": "string",
+  "displayAddress": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+  "firstName": "string",
+  "lastName": "string",
+  "gender": "string",
+  "street": "string",
+  "postalCode": "string",
+  "city": "string",
+  "country": "string",
+  "fhirServer": "string",
+  "id": "string",
+  "displayAddress": "string"
+}
+```
+
+### GET - /api/v1/patient/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+   "firstName": "string",
+  "lastName": "string",
+  "gender": "string",
+  "street": "string",
+  "postalCode": "string",
+  "city": "string",
+  "country": "string",
+  "fhirServer": "string",
+  "id": "string",
+  "displayAddress": "string"
+}
+```
+
+### GET - /api/v1/patient/name/{name}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "firstName": "string",
+  "lastName": "string",
+  "gender": "string",
+  "street": "string",
+  "postalCode": "string",
+  "city": "string",
+  "country": "string",
+  "fhirServer": "string",
+  "id": "string",
+  "displayAddress": "string"
+}
+```
+
+### GET - /api/v1/patient/gender/{gender}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "firstName": "string",
+    "lastName": "string",
+    "gender": "string",
+    "street": "string",
+    "postalCode": "string",
+    "city": "string",
+    "country": "string",
+    "fhirServer": "string",
+    "id": "string",
+    "displayAddress": "string"
+}
+```
+
+### GET - /api/v1/patient/address/{address}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "firstName": "string",
+    "lastName": "string",
+    "gender": "string",
+    "street": "string",
+    "postalCode": "string",
+    "city": "string",
+    "country": "string",
+    "fhirServer": "string",
+    "id": "string",
+    "displayAddress": "string"
+}
+```
+
+## Observation Endpoint
+
+### POST - /api/v1/observation/weight
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "weight": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+  "weight": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+### POST - /api/v1/observation/weight/date
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+   "date": "2021-06-18",
+  "patientId": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+  "weight": 0,
+    "date": "2021-06-18",
+    "patientID": "string",
+    "fhirServer": "string",
+    "deviceID": "string",
+    "goalID": "string",
+    "id": "string"
+}
+```
+
+### POST - /api/v1/observation/steps
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+   "steps": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+ "steps": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+### POST - /api/v1/observation/steps/date
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "date": "2021-06-18",
+  "patientId": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+    "steps": 0,
+    "date": "2021-06-18",
+    "patientID": "string",
+    "fhirServer": "string",
+    "deviceID": "string",
+    "goalID": "string",
+    "id": "string"
+}
+```
+
+### GET - /api/v1/observation/weight/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "weight": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+### GET - /api/v1/observation/weight/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "weight": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+### GET - /api/v1/observation/weight/goal/{goalId}/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+    "weight": 0,
+    "date": "2021-06-18",
+    "patientID": "string",
+    "fhirServer": "string",
+    "deviceID": "string",
+    "goalID": "string",
+    "id": "string"
+}
+```
+
+### GET - /api/v1/observation/steps/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+    "steps": 0,
+  "date": "2021-06-18",
+  "patientID": "string",
+  "fhirServer": "string",
+  "deviceID": "string",
+  "goalID": "string",
+  "id": "string"
+}
+```
+
+### GET - /api/v1/observation/steps/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+   "steps": 0,
+    "date": "2021-06-18",
+    "patientID": "string",
+    "fhirServer": "string",
+    "deviceID": "string",
+    "goalID": "string",
+    "id": "string"
+}
+```
+
+### GET - /api/v1/observation/steps/goal/{goalId}/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+   "steps": 0,
+    "date": "2021-06-18",
+    "patientID": "string",
+    "fhirServer": "string",
+    "deviceID": "string",
+    "goalID": "string",
+    "id": "string"
+}
+```
+
+## Device Endpoint
+
+### GET - /api/v1/device
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "id": "string",
+    "name": "string",
+    "manufacturer": "string",
+    "status": "string",
+    "type": "string",
+    "note": "string",
+    "patientID": "string",
+    "fhirServer": "string"
+}
+```
+
+### Post - /api/v1/device
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "id": "string",
+  "name": "string",
+  "manufacturer": "string",
+  "status": "string",
+  "type": "string",
+  "note": "string",
+  "patientID": "string",
+  "fhirServer": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "name": "string",
+  "manufacturer": "string",
+  "status": "string",
+  "type": "string",
+  "note": "string",
+  "patientID": "string",
+  "fhirServer": "string"
+}
+```
+
+### GET - /api/v1/device/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+   "id": "string",
+  "name": "string",
+  "manufacturer": "string",
+  "status": "string",
+  "type": "string",
+  "note": "string",
+  "patientID": "string",
+  "fhirServer": "string"
+}
+```
+
+## Composition Endpoint
+
+### POST - /api/v1/composition
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "patientId": "string",
+  "date": "2021-06-18T20:41:56.782Z",
+  "id": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+  "patientId": "string",
+  "date": "2021-06-18T20:41:56.784Z",
+  "id": "string"
+}
+```
+
+### GET - /api/v1/composition/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "patientId": "string",
+  "date": "2021-06-18T20:43:25.962Z",
+  "id": "string"
+}
+```
+
+## Practitioner Endpoint
+
+### GET - /api/v1/practitioner
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "id": "string",
+    "firstName": "string",
+    "lastName": "string"
+}
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
