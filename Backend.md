@@ -81,6 +81,187 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 }
 ```
 
+### POST - /api/v1/goal/weight
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-18T19:16:18.212Z",
+  "weightGoal": 0
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-18T19:16:18.214Z",
+  "weightGoal": 0
+}
+```
+
+### POST - /api/v1/goal/weight/date
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "date": "2021-06-18",
+  "patientId": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+   "id": "string",
+   "description": "string",
+   "patientId": "string",
+   "dueDate": "2021-06-18T19:19:14.171Z",
+   "weightGoal": 0
+}
+```
+
+### POST - /api/v1/goal/steps
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-18T19:21:54.676Z",
+  "stepsGoal": 0
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-18T19:21:54.677Z",
+  "stepsGoal": 0
+}
+```
+
+### POST - /api/v1/goal/steps/date
+
+**Beschreibung:**
+
+**Request Body:**
+
+```json
+{
+  "date": "2021-06-18",
+  "patientId": "string"
+}
+```
+
+**Response:**
+
+```json
+{
+    "id": "string",
+    "description": "string",
+    "patientId": "string",
+    "dueDate": "2021-06-18T19:23:47.318Z",
+    "stepsGoal": 0
+}
+```
+
+### GET - /api/v1/goal/weight/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "date": "2021-06-18",
+  "patientId": "string"
+}
+```
+
+### GET - /api/v1/goal/weight/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+    "id": "string",
+    "description": "string",
+    "patientId": "string",
+    "dueDate": "2021-06-18T19:38:08.054Z",
+    "weightGoal": 0
+}
+```
+
+### GET - /api/v1/goal/steps/{id}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+  "id": "string",
+  "description": "string",
+  "patientId": "string",
+  "dueDate": "2021-06-18T19:51:38.356Z",
+  "stepsGoal": 0
+}
+```
+
+### GET - /api/v1/goal/steps/patient/{patientId}
+
+**Beschreibung:**
+
+
+
+**Response:**
+
+```json
+{
+   "id": "string",
+   "description": "string",
+   "patientId": "string",
+   "dueDate": "2021-06-18T19:53:10.314Z",
+   "stepsGoal": 0
+}
+```
+
+
+
+
+
+
+
 # Package Diagramm
 
 ![Package Diagram](uploads/72581a07b641e72adfeffa5dfb3e943f/Untitled_Workspace.png)
