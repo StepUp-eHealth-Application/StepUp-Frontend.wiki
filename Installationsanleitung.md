@@ -36,7 +36,7 @@ Um die App verwenden zu können, muss das StepUp Backend laufen
 
 ## App installieren
 
-1. Transferieren Sie die APK Datei auf Ihr Smartphone. 
+1. Transferieren Sie die APK Datei auf Ihr Smartphone. Zum Beispiel per SD Karte, Google Drive, USB.
 
 ![image](uploads/dc68369f1636987ce6767fc9eb2e1745/image.png)
 
