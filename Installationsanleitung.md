@@ -2,7 +2,13 @@
 Über die Releases können Sie die APK und die Docker Compose Datei für das Backend herunterladen. Laden Sie den aktuellsten Release herunter.
 ![image](uploads/d9653b621de86d683d71422b4b7eec9e/image.png)
 
-# Backend aufsetzen
+# Video
+
+![Installationsanleitung-StepUp](uploads/3f9049da7387ab3f2b892449d70ad90d/Installationsanleitung-StepUp.mp4)
+
+# Schriftliche Anleitung
+
+## Backend aufsetzen
 Um die App verwenden zu können, muss das StepUp Backend laufen
 
 1. Laden Sie die `docker-compose.yml` Datei in ein Verzeichnis Ihrer wahl herunter
@@ -27,7 +33,7 @@ Um die App verwenden zu können, muss das StepUp Backend laufen
 
 ![image](uploads/9f09bc24447eded9837b40fb6c3f7f18/image.png)
 
-# App installieren
+## App installieren
 
 1. Transferieren Sie die APK Datei auf Ihr Smartphone. 
 
