@@ -45,4 +45,4 @@ Um die App verwenden zu können, muss das StepUp Backend laufen
 
 ![image](uploads/63c241caaad6472d295bc4f7a7b3f956/image.png)
 
-**Nun sollte alles fertig aufgesetzt sein. Um die App nun ohne Einschränkungen zu benutzen, sollten Sie als nächstes die [App fertig konfigurieren](https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_anwendung_fhir1/-/wikis/Konfiguration-der-App)**
+**Nun sollte alles fertig aufgesetzt sein. Um die App nun ohne Einschränkungen zu benutzen, sollten Sie als nächstes die [App konfigurieren](https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_anwendung_fhir1/-/wikis/Konfiguration-der-App)**
