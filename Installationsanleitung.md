@@ -5,9 +5,7 @@
 # Backend aufsetzen
 Um die App verwenden zu können, muss das StepUp Backend laufen
 
-1. Starten Sie ein Konsole in dem Verzeichnis, indem auch die `docker-compose.yml` Datei ist.
-
-![image](uploads/82c0ce18b875912b27b3f74db324c3aa/image.png)
+1. Laden Sie die `docker-compose.yml` Datei in ein Verzeichnis Ihrer wahl herunter
 
 2. Erstellen Sie das Verzeichnis "stepupbackend" im selben Verzeichnis wie die docker-compose.yml
 
@@ -17,11 +15,15 @@ Um die App verwenden zu können, muss das StepUp Backend laufen
 
 ![image](uploads/7729f3bc4efce62c99363e6b04f01899/image.png)
 
-5. Starten Sie das Backend mit dem Kommando `docker-compose up`
+5. Starten Sie ein Konsole in dem Verzeichnis, indem auch die `docker-compose.yml` Datei ist.
+
+![image](uploads/82c0ce18b875912b27b3f74db324c3aa/image.png)
+
+6. Starten Sie das Backend mit dem Kommando `docker-compose up`
 
 ![image](uploads/822c583b0f2e32cc559573b32d47723e/image.png)
 
-6. Nachdem der Spring Banner zu sehen ist, sollte das Backend erfolgreich gestartet sein
+7. Nachdem der Spring Banner zu sehen ist, sollte das Backend erfolgreich gestartet sein
 
 ![image](uploads/9f09bc24447eded9837b40fb6c3f7f18/image.png)
 
