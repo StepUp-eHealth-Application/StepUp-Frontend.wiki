@@ -11,7 +11,25 @@ Der Code für das Backend befindet sich im Repository unter `stepupbackend`. Um 
 
 2. Warte bis alle Abhängigkeiten durch die IDE aufgelöst wurden
 
-3. Nun kannst du mit dem Code beginnen. Alternativ kannst du das Backend über den "Play" Button starten. Nach dem Start sollte der Server Standardmäßig auf Port 8000 laufen
+3. Nun muss du eine Konfiguration erstellen. Dafür solltest du auf "Add Configuration..." klicken
+![image](uploads/c7b574e0ac4d080ea8248f05c6cfff15/image.png)
+
+4. In dem neuen Fenster, klicke auf das Plus Symbol
+![image](uploads/fd2e181fce448b9831d3bf167951df3d/image.png)
+
+5. Wähle die Konfiguration "Applikation"
+![image](uploads/e1fd3807cd1f72fd1ba2afa09f8a26d9/image.png)
+
+6. Gebe der Konfiguration einen Namen und klicke danach auf "Browse..."
+![image](uploads/d8c6d1e6dfb85c367fd046ecb1f56a77/image.png)
+
+7. Es wird ein neues Fenster geöffnet. Wechsel in den Reiter "Project". Nun klappe die Struktur src > main > java > de.hskempten.stepupbackend auf. Wähle die Klasse `StepupbackendApplication` aus. Gehe schließlich auf "Ok".
+![image](uploads/e8e467ac3556004ca6c10d7c850c4800/image.png)
+
+8. Nun kann die Konfiguration mit dem Klick auf "OK" abgschlossen werden
+![image](uploads/9cb824d3961e1ede5babd293deafa845/image.png)
+
+9. Nun kannst du mit dem Code beginnen. Alternativ kannst du das Backend über den "Play" Button starten. Nach dem Start sollte der Server Standardmäßig auf Port 8000 laufen
 ![image](uploads/fc2310ef620603731bab8bff41ad99a2/image.png)
 
 # Swagger UI und API Dokumentation
