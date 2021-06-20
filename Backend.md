@@ -21,13 +21,17 @@ Du kannst zur Swagger UI navigieren, indem du die URL http://localhost:8000/swag
 
 Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist die OpenAPI Spezifikation Version 3.0 unter http://localhost:8000/api-docs erreichbar.
 
+# Package Diagramm
+
+![Package Diagram](uploads/72581a07b641e72adfeffa5dfb3e943f/Untitled_Workspace.png)
+
 # API Endpoints
 
 ## Goal Endpoint
 
 ### PUT - /api/v1/goal/weight/{id}
 
-**Beschreibung:**
+**Beschreibung:** Gesundheitsziel Gewicht bearbeiten
 
 **Request Body:**
 
@@ -55,7 +59,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### PUT - /api/v1/goal/steps/{id}
 
-**Beschreibung:**
+**Beschreibung:** Gesundheitsziel Schritte bearbeiten
 
 **Request Body:**
 
@@ -83,7 +87,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/goal/weight
 
-**Beschreibung:**
+**Beschreibung:** Neues Gesundheitsziel für Gewicht erstellen
 
 **Request Body:**
 
@@ -111,7 +115,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/goal/weight/date
 
-**Beschreibung:**
+**Beschreibung:** Gewicht Gesundheitsziele für ein bestimmtes Datum abfragen
 
 **Request Body:**
 
@@ -136,7 +140,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/goal/steps
 
-**Beschreibung:**
+**Beschreibung:** Gesundheitsziel Schritte anlegen
 
 **Request Body:**
 
@@ -164,7 +168,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/goal/steps/date
 
-**Beschreibung:**
+**Beschreibung:** Gesundheitsziel Schritte für ein bestimmtes Datum abfragen
 
 **Request Body:**
 
@@ -189,9 +193,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/goal/weight/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Gesundheitsziel anhan der ID abfragen
 
 **Response:**
 
@@ -204,9 +206,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/goal/weight/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Gesundheitsziele für einen Patienten abfragen
 
 **Response:**
 
@@ -222,9 +222,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/goal/steps/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gesundheitsziel Schritt anhand der ID abfragen
 
 **Response:**
 
@@ -240,9 +238,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/goal/steps/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gesundheitsziel Schritte für einen Patienten abfragen
 
 **Response:**
 
@@ -260,7 +256,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### Post - /api/v1/settings/fhirserver
 
-**Beschreibung:**
+**Beschreibung:** FHIR Server spezifizieren
 
 **Request Body:**
 
@@ -280,9 +276,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/settings/
 
-**Beschreibung:**
-
-
+**Beschreibung:** Alle Einstellungen zurückliefern
 
 **Response:**
 
@@ -295,13 +289,12 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/patient
 
-**Beschreibung:**
-
-
+**Beschreibung:** Alle Patienten zurück liefern
 
 **Response:**
 
 ```json
+[
 {
     "firstName": "string",
     "lastName": "string",
@@ -314,11 +307,12 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
     "id": "string",
     "displayAddress": "string"
 }
+]
 ```
 
 ### Post - /api/v1/patient
 
-**Beschreibung:**
+**Beschreibung:** Patienten erstellen
 
 **Request Body:**
 
@@ -356,9 +350,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/patient/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Patient anhand der ID zurückliefern
 
 **Response:**
 
@@ -379,9 +371,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/patient/name/{name}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Patienten nach Name suchen (Vor und Nachname sind möglich)
 
 **Response:**
 
@@ -402,9 +392,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/patient/gender/{gender}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Patienten nach Geschlecht suchen
 
 **Response:**
 
@@ -425,9 +413,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/patient/address/{address}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Patienten anhand der Addresse suchen (Straße, Postleitzahl, Ort, Land)
 
 **Response:**
 
@@ -450,7 +436,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/observation/weight
 
-**Beschreibung:**
+**Beschreibung:** Gewicht Beobachtung erstellen
 
 **Request Body:**
 
@@ -482,7 +468,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/observation/weight/date
 
-**Beschreibung:**
+**Beschreibung:** Gewicht Beobachtung anhand des Datums abfragen
 
 **Request Body:**
 
@@ -509,7 +495,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/observation/steps
 
-**Beschreibung:**
+**Beschreibung:** Schritte Beobachtung erstellen
 
 **Request Body:**
 
@@ -541,7 +527,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/observation/steps/date
 
-**Beschreibung:**
+**Beschreibung:** Schritte Beobachtung anhand des Datums zurückliefern
 
 **Request Body:**
 
@@ -568,9 +554,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/weight/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Beobachtung anhand der ID zurückliefern
 
 **Response:**
 
@@ -588,9 +572,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/weight/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Beobachtungen für einen bestimmten Patienten zurückliefern
 
 **Response:**
 
@@ -608,9 +590,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/weight/goal/{goalId}/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Beobachtungen die zur einer bestimmten Gesundheitsziel eiens Patienten erstellt wurden, zurückliefern
 
 **Response:**
 
@@ -628,9 +608,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/steps/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Schritte Beobachtung anhand der ID zurückliefern
 
 **Response:**
 
@@ -648,9 +626,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/steps/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Schritte Beobachtungen von einem bestimmten Patienten zurückliefern
 
 **Response:**
 
@@ -668,9 +644,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/observation/steps/goal/{goalId}/patient/{patientId}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gewicht Beobachtungen, die für ein bestimmtes Gesundheitsziel eines Patienten erstellt wurden, zurückliefern
 
 **Response:**
 
@@ -690,13 +664,12 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/device
 
-**Beschreibung:**
-
-
+**Beschreibung:** Alle Geräte zurückliefern
 
 **Response:**
 
 ```json
+[
 {
   "id": "string",
     "name": "string",
@@ -707,11 +680,12 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
     "patientID": "string",
     "fhirServer": "string"
 }
+]
 ```
 
 ### Post - /api/v1/device
 
-**Beschreibung:**
+**Beschreibung:** Ein Gerät erstellen
 
 **Request Body:**
 
@@ -745,9 +719,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/device/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Gerät anhand der ID zurückliefern
 
 **Response:**
 
@@ -768,7 +740,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### POST - /api/v1/composition
 
-**Beschreibung:**
+**Beschreibung:** Neues zusammenfassendes Dokument erstellen
 
 **Request Body:**
 
@@ -792,9 +764,7 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 
 ### GET - /api/v1/composition/{id}
 
-**Beschreibung:**
-
-
+**Beschreibung:** Zusammenfassung anhand der ID zurückliefern
 
 **Response:**
 
@@ -809,10 +779,8 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
 ## Practitioner Endpoint
 
 ### GET - /api/v1/practitioner
-
-**Beschreibung:**
-
-
+ 
+**Beschreibung:** Alle Leistungserbringer zurückliefern
 
 **Response:**
 
@@ -823,25 +791,3 @@ Die Swagger UI enthält auch die aktuellste API Dokumentation. Alternativ ist di
     "lastName": "string"
 }
 ```
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Package Diagramm
-
-![Package Diagram](uploads/72581a07b641e72adfeffa5dfb3e943f/Untitled_Workspace.png)
