@@ -9,6 +9,7 @@ Hier findet ihr Dokumentation zu unserer Software.
 # Informationen für Entwickler
 - [Pflichtenheft](Pflichtenheft)
 - [Frontend](Frontend)
+- [Frontend Keystroke-Modell](Frontend-Keystroke-Modell)
 - [Backend](Backend)
 - [Coding Guidelines](Coding-Guidelines)
 - [Design](Design)
