@@ -3,5 +3,3 @@
 
 
 ## Funktionalität des Patienten
-
-
