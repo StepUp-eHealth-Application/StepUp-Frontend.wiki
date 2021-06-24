@@ -3,3 +3,4 @@
 
 
 ## Funktionalität des Patienten
+`.docs/user-manual/leistungserbringer-funktionalitaet/LE_1.png`
