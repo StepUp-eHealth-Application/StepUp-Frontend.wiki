@@ -1,7 +1,7 @@
 # Inhaltsverzeichnis
 - [Funktionalität des Leistungserbringers](#funktionalität-des-Leistungserbringers)
 - [Funktionalität des Patienten](#funktionalität-des-patienten)
-- [Rollenauswahl](##rollenauswahl)
+- [Rollenauswahl](#rollenauswahl)
 - [Patientendaten anzeigen](##patientendaten anzeigen)
 - [Gesundheitsziele erstellen](##gesundheitsziele-erstellen)
 - [Beobachtungen erfassen](##beobachtungen-erfassen)
