@@ -80,7 +80,7 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 ## Gesundheitsziele erstellen
 
-1. Im Haupmenü die Floating-Button ("Plus"-Symbol) drücken.
+1. Im Haupmenü den Floating-Button ("Plus"-Symbol) drücken.
 
 ![image](uploads/1c1948e288099239e9ef4dcbe55f4ab0/image.png)
 
@@ -95,3 +95,25 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 4. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint.
 
 ![image](uploads/fcded4639944db750f1eadfcca119fab/image.png)
+
+## Beobachtungen erfassen
+
+1. Um eine Beobachtung zu erfassen, muss zuvor über das Hauptmenü das entsprechende Gesundheitsziel ausgewählt werden.
+
+![image](uploads/624f284c1adead27e4fbdf1a4c799951/image.png)
+
+2. Im Auswahlmenü "Beobachtungen anzeigen" drücken.
+
+![image](uploads/049b0fd82bb70372bcf76224931a9be7/image.png)
+
+3. Im Beobachtungsmenü den Floating Button (Plus-Symbol) drücken.
+
+![image](uploads/56517b80c3206ffbb9728bb2001ff519/image.png)
+
+4. Den erreichten Wert der Beobachtung (1), das Gerät (2) und das Datum (3), an dem die Beobachtung durchgeführt wurde, eintragen und anschließend auf "Speichern" (4) drücken.
+
+![image](uploads/46f2af237b02abfec9f6ab3a4f2ddef3/image.png)
+
+5. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint.
+
+![image](uploads/515ea69a887bc1ff6b9e76c29752c16c/image.png)
