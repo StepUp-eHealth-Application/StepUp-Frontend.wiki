@@ -182,3 +182,20 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 ![image](uploads/35aeb40ccf7cc66b4ff86b8ac8f8b5af/image.png)
 
+## Zusammenfassung erstellen
+
+1. Im Hauptmenü die Option "Zusammenfassung" auswählen.
+
+![image](uploads/dac67fdefcc391ccb157e085eb752e7b/image.png)
+
+2. Datum auswählen.
+
+![image](uploads/8d47ff474048bfe489ff527f7e53c11a/image.png)
+
+3. "Zusammenfassung erstellen" Button drücken.
+
+![image](uploads/6ddb11768e57ed9e8ab6fefb47c26533/image.png)
+
+4. Warten bis eine Erfolgsmeldung erscheint.
+
+![image](uploads/c0bc683eeca60f835bdd0bf14bb4a954/image.png)
