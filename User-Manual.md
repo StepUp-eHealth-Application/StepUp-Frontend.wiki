@@ -79,3 +79,19 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 ![image](uploads/119afb348e673ebeafde84cef260281b/image.png)
 
 ## Gesundheitsziele erstellen
+
+1. Im Haupmenü die Floating-Button ("Plus"-Symbol) drücken.
+
+![image](uploads/1c1948e288099239e9ef4dcbe55f4ab0/image.png)
+
+2. Im Auswahlmenü das gewünschte Gesundheitsziel auswählen.
+
+![image](uploads/d683f9686a1fb572a10bc8a462226895/image.png)
+
+3. Das gewünschte Ziel ausfüllen. Das Datum, wann das Ziel erreicht werden soll, ausfüllen. Anschließend auf "Speichern" drücken.
+
+![image](uploads/f30b8332a55cdc0cc32b247cab510142/image.png)
+
+4. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint.
+
+![image](uploads/fcded4639944db750f1eadfcca119fab/image.png)
