@@ -1,5 +1,81 @@
-## Funktionalität des Leistungserbringers
+# Funktionalität des Leistungserbringers
 1. Um die Funktionen des Leistungserbringers nutzen zu können, müssen Sie im Rollenmenü die Option "Leistungserbringer" wählen.
 
+![image](uploads/bbecc902fec84812ef5ecd14425adc04/image.png)
 
-## Funktionalität des Patienten
+2. Warten bis die verfügbaren Patienten geladen wurden.
+
+![image](uploads/242c00c8400882030b375098d02794c9/image.png)
+
+3. Filterung anwenden (Es kann nur eine der beiden Optionen gleichzeitig genutzt werden!).
+Option 1: Nach Geschlecht filtern: Gesuchtes geschlecht wählen (1) und "Filter nach Geschlecht" (2) drücken.
+
+![image](uploads/6592e339b80023ec39f0030478eb40d2/image.png)
+
+Option 2: Nach Adresse filtern: Adressteil eingeben (1) und "Filter nach Adresse" (2) drücken.
+
+![image](uploads/7f2a4070822b8d2a84a14a1c49513930/image.png)
+
+4. Filterung nach Namen (mit den vorigen Filtern kombinierbar): Namen oder Namensteile eingeben.
+
+![image](uploads/a13c6646a682df06770d1361b02b58cf/image.png)
+
+5. Gewünschten Patienten auswählen.
+
+![image](uploads/3991ae586a2df4bf908cb166cd43e8c0/image.png)
+
+Von nun an besteht dieselbe Funktionalität wie als Patient. Folgende Aktionen bezüglich Gesundheitszielen und Beobachtungen werden auf den angezeigten Patienten durchgeführt.
+
+![image](uploads/f15d085ca565c897a73c4d0393cfeb56/image.png)
+
+
+# Funktionalität des Patienten
+
+## Rollenauswahl
+
+1. Nach dem Start der App, öffnet sich die Rollenauswahl.
+
+![image](uploads/2927d22bd825f911e71b2af295eed009/image.png)
+
+2. Durch das Anklicken des entsprechenden Buttons gelangen Sie zur Funktionalität der entsprechenden Rolle.
+
+![image](uploads/46f4ccba3094d84b1bee7c140d681b6c/image.png)
+
+## Patientenprofil erstellen
+
+1. Im Hautpmenü, öffnen Sie das Menü (1) und wählen Sie "Profil erstellen" aus (2).
+
+![image](uploads/4eebbcd11de8d4943bbc11478d3e46c7/image.png)
+
+2. Geben Sie Vorname (1), Nachname (2), Geschlecht (3) und Addresse (4) ein. Speichern Sie Ihre Eingabe mit einem Klick auf den "Speichern" Button (5).
+
+![image](uploads/0061f512862504e1c1271b5ba8f54128/image.png)
+
+3. Wenn Sie mit der Eingabe zufrieden sind, wählen Sie "Bestätigen".
+
+![image](uploads/76b070408e504569ed2e2d69ee680563/image.png)
+
+4. Wenn Ihr Profil erfolgreich erstellt wurde, erhalten Sie eine Erfolgsmeldung.
+
+![image](uploads/6669de9d3a0218073529e4c941b486fd/image.png)
+
+5. Gehen Sie zurück in die "Rollenauswahl".
+
+![image](uploads/207669d5bb05c2613e5c04a257f32b32/image.png)
+
+6. Wenn Sie nun auf "Patient" klicken, gelangen Sie wieder in das Hauptmenü. Dort können Sie dann Ihr neues 
+Profil mit Gesundheitszielen und Beobachtungen füllen.
+
+![image](uploads/8698d76282f855e228e8667cfa56fb43/image.png)
+
+## Patientendaten anzeigen
+
+1. Im Hauptmenü des Patienten (bzw. wenn der Leistungserbringer einen Patienten ausgewählt hat) können die persönlichen Daten des Patienten angezeigt werden. Dazu klickt man zuerst auf den Menü-Button und anschließen auf "Persönliche Daten".
+
+![image](uploads/3bbaa32e62f3684311f5e8c3a7a4c9a2/image.png)
+
+2. Nun werden alle gespeicherten Informationen zu dem entsprechenden Patienten angezeigt. Unten erscheint zusätzlich eine Statusmeldung, ob das Laden der Patientendaten erfolgreich war oder nicht.
+
+![image](uploads/119afb348e673ebeafde84cef260281b/image.png)
+
+## Gesundheitsziele erstellen
