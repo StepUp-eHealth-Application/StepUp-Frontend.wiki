@@ -117,3 +117,35 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 5. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint.
 
 ![image](uploads/515ea69a887bc1ff6b9e76c29752c16c/image.png)
+
+## Gesundheitsziele anzeigen
+
+1. Die Gesundheitsziele werden angezeigt, sobald der Leistungserbringer einen Patienten ausgewählt hat oder der Patient ins Hauptmenü navigiert.
+
+![image](uploads/eed41b570f97844577a57303999c9879/image.png)
+
+## Gesundheitsziele ändern
+
+1. Klicken Sie im Hauptmenü auf das Gesundheitsziel, welches Sie ändern möchten. 
+
+![image](uploads/f2f92eeaf93b3e12ab04ed6b9035bd50/image.png)
+
+2. Klicken Sie auf "Gesundheitsziel bearbeiten". 
+
+![image](uploads/f9c5061e155467e90728857ae430b41e/image.png)
+
+3. Warten Sie bis das Gesundheitsziel geladen wurde.
+
+![image](uploads/b99a21c34390d05ef0b71203132ab8d2/image.png)
+
+4. Nachdem Sie das Gesundheitsziel bearbeitet haben, klicken Sie auf "Speichern".
+
+![image](uploads/9b3f89dc31ba13f34498bc2d990adc1c/image.png)
+
+5. Warten Sie bis eine Erfolgsmeldung erscheint.
+
+![image](uploads/44795b1ce3e9b099b93433c0a323d4dc/image.png)
+
+6. Wenn Sie nun in das Hauptmenü zurückkehren, sollte das Gesundheitsziel geändert sein.
+
+![image](uploads/b2c1de0e0bea048de965aa779c5528ca/image.png)
