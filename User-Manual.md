@@ -149,3 +149,36 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 6. Wenn Sie nun in das Hauptmenü zurückkehren, sollte das Gesundheitsziel geändert sein.
 
 ![image](uploads/b2c1de0e0bea048de965aa779c5528ca/image.png)
+
+## Beobachtungen anzeigen
+
+1. In der Übersicht der Gesundheitsziele, dass gewünschte Ziel, zu dem die Beobachtungen angezeigt werden sollen, auswählen und anklicken.
+
+![image](uploads/87322f2decea13b4287e75ab4b1c5e28/image.png)
+
+2. Die Aktion "BEOBACHTUNGEN ANZEIGEN" auswählen.
+
+![image](uploads/6cf0a1bea845e0c721edff70fc9261d2/image.png)
+
+3. Sobald die Beobachtunge erfolgreich angezeigt wird, erscheint eine Erfolgsmeldung. Es werden nun die Beobachtungen zu dem Gesundheitsziel angezeigt.
+
+![image](uploads/eb169ec1de87d58d6fcb5abb1d4ab5fe/image.png)
+
+## Gerät erstellen
+
+1. Öffnen Sie das Menü im Hauptmenü und klicken Sie auf "Neues Gerät anlegen".
+
+![image](uploads/59e5e23114c7f0dd942d6b84ff16d380/image.png)
+
+2. Füllen Sie die Eingabefelder aus.
+
+![image](uploads/00ecceca6f10799556547e2e4bc3fa9a/image.png)
+
+3. Nachdem Sie alle Felder ausgefüllt haben, klicken Sie auf "Gerät erstellen".
+
+![image](uploads/d065cd2f14f2db7f0877b32cfea84514/image.png)
+
+4. Nachem das Gerät erfolgreich erstellt wurde, wird eine Erfolgsmeldung angezeigt
+
+![image](uploads/35aeb40ccf7cc66b4ff86b8ac8f8b5af/image.png)
+
