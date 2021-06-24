@@ -190,3 +190,25 @@
 - Fahri: Dockerfile für Backend erstellen; Beta Release; Beta Release prüfen; Installationsanleitung
 - Ahmad: API Endpoints dokumentieren
 - Der Rest: User Manual erstellen
+
+# 24.06.21 (15:45 Uhr - 16:22 Uhr)
+
+## Was wurde seit letztem mal gemacht?:
+
+- Ahmad: API Dokumentation fertig; Keystroke Modell wird noch erstellt
+- Daniel + Simon: Gesundheitsziele / Beboachtugen anzeigen
+- Jonathan: Dokumentation für das User-Manual erstellt
+- Simon: Beobachtungen aufgepimpt, Dokumentation für das User-Manual erstellt
+- Fahri: Backend Bug fixing; Beta Release erstellt
+
+## Was während des Meetings besprochen wurde:
+- Simon wird die Walkthrough Videos und Getting-Started erstellen; Walktrough und Getting-Started sollen zwei verschiedene Videos sein
+- Merge von Dev nach Master
+- StepUp Backend ist aufm Docker Hub
+- Fahri: README aufm Docker Hub anpassen -> Hapi fhir server entfernen
+- `gesundheitsziel_Gewicht_setzen_aendern` wurde für das Beta Release gelöscht
+- Beta Release hat alle Tests bestanden
+- Finales Release erstellt: https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_anwendung_fhir1/-/releases/v1.0
+- Jonathan: Dokumentation ins Wiki kopieren
+- Daniel: Dokumentation nach Requirements testen
+- **Meeting auf Montag 28.06. 16 Uhr verschoben**
