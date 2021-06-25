@@ -2,7 +2,7 @@
 - [Funktionalität des Leistungserbringers](#funktionalität-des-leistungserbringers)
 - [Funktionalität des Patienten](#funktionalität-des-patienten)
 - [Rollenauswahl](#rollenauswahl)
-- [Patientendaten anzeigen](#patientendaten anzeigen)
+- [Patientendaten anzeigen](#patientendaten-anzeigen)
 - [Gesundheitsziele erstellen](##gesundheitsziele-erstellen)
 - [Beobachtungen erfassen](#beobachtungen-erfassen)
 - [Gesundheitsziele anzeigen](#gesundheitsziele-anzeigen)
