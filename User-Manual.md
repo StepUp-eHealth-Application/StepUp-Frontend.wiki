@@ -1,5 +1,5 @@
 # Inhaltsverzeichnis
-- [Funktionalität des Leistungserbringers](#funktionalität-des-Leistungserbringers)
+- [Funktionalität des Leistungserbringers](#funktionalität-des-leistungserbringers)
 - [Funktionalität des Patienten](#funktionalität-des-patienten)
 - [Rollenauswahl](#rollenauswahl)
 - [Patientendaten anzeigen](#patientendaten anzeigen)
