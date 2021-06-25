@@ -86,7 +86,7 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 1. Im Hauptmenü des Patienten (bzw. wenn der Leistungserbringer einen Patienten ausgewählt hat) können die persönlichen Daten des Patienten angezeigt werden. Dazu klickt man zuerst auf den Menü-Button und anschließen auf "Persönliche Daten".
 
-![image](uploads/3bbaa32e62f3684311f5e8c3a7a4c9a2/image.png)
+![image](uploads/2fc82a662a09e43e69d3805c9b9570c1/image.png)
 
 2. Nun werden alle gespeicherten Informationen zu dem entsprechenden Patienten angezeigt. Unten erscheint zusätzlich eine Statusmeldung, ob das Laden der Patientendaten erfolgreich war oder nicht.
 
