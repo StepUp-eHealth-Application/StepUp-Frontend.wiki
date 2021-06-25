@@ -200,7 +200,7 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 1. Im Hauptmenü die Option "Zusammenfassung" auswählen.
 
-![image](uploads/dac67fdefcc391ccb157e085eb752e7b/image.png)
+![image](uploads/40209aa6c52b7cf4bc77b78d9b19b924/image.png)
 
 2. Datum auswählen.
 
