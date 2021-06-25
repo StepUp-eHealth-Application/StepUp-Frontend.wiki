@@ -46,7 +46,7 @@ Um die App verwenden zu können, muss das StepUp Backend laufen
 
 3. Nun sollte abgefragt werden, ob Sie die App wirklich installieren möchten. Um die App zu installieren, bestätigen Sie mit "Install"
 
-![image](uploads/e426fc736f28de3ace65475917f8dcb9/image.png)
+![image](uploads/770d0db076d4b4e0406c03e738f3b0ba/image.png)
 
 4. Nachdem die App erfolgreich installiert wurde, erscheint eine Erfolgsmeldung. Nun können Sie entscheiden, ob Sie die App direkt starten möchten.
 
