@@ -16,7 +16,7 @@
 
 5. Navigieren Sie zurück zum Hauptmenü und öffnen Sie das Menü. Klicken Sie auf "Profil erstellen"
 
-![image](uploads/04f2d99f746d629648f6c1e91767fd25/image.png)
+![image](uploads/1b957125068db3160603a63e1f303428/image.png)
 
 6. Nun öffnet sich die Benutzeroberfläche mit dem Sie ein neues Profil anlegen können. Geben Sie Ihre Daten ein
 
