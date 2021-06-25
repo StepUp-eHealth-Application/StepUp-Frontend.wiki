@@ -106,7 +106,7 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 ![image](uploads/f30b8332a55cdc0cc32b247cab510142/image.png)
 
-4. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint.
+4. Warten bis eine Erfolgsmeldung/Fehlermeldung erscheint. Beachten Sie, dass diese Erfolgmeldung nicht angibt, dass das entsprechende Gesundheitsziel bereits erstellt wurde. Der Server bearbeitet die Anfrage asynchron. Dies bedeutet, dass abhängig von der Auslastung des Servers, das Gesundheitsziel erst später erstellt wird. Dies bedeutet, dass es bis zu 5 Minuten dauern kann, bis das Gesundheitsziel im Hauptmenü angezeigt wird.
 
 ![image](uploads/fcded4639944db750f1eadfcca119fab/image.png)
 
