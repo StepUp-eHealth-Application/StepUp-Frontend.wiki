@@ -1,3 +1,9 @@
+# Konfigurationsvideo
+
+![Konf_Full](uploads/5e62ecfc547ad516e8f5b675d0b97f8d/Konf_Full.mp4)
+
+# Textanleitung
+
 1. Bevor Sie mit der Nutzung der App starten können, müssen Sie einige Einstellungen vornehmen. Öffnen Sie die App und wählen Sie die Rolle "Patient" aus.
 
 ![image](uploads/60f2277f994576e6e9ccf8a4e5347f89/image.png)
