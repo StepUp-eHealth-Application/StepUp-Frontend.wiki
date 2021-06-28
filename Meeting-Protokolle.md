@@ -212,3 +212,20 @@
 - Jonathan: Dokumentation ins Wiki kopieren
 - Daniel: Dokumentation nach Requirements testen
 - **Meeting auf Montag 28.06. 16 Uhr verschoben**
+
+# 28.06.21 (16:00 Uhr - 16:19 Uhr)
+
+## Was wurde bis heute gemacht:
+- Ahmad: Keystroke-Modell fertig; Hochladen ins Wiki heute
+- Daniel: Dokumentation nach Requirements durchgegangen; Hat alles gepasst
+- Fahri: Requirements getests (Hat alles gepasst); Dokumenatition getestet
+- Jonathan: Requirements getestet (Hat alles gepasst); Dokumentation ins Wiki kopiert
+- Simon: Konfiguration Video fertig; Voice Over für Walkthrough fehlt
+
+## Was wurde während des Meetings besprochen:
+- Issues sind fast
+- Tests sind alle erfolgreich
+- Keine weiteren Probleme aufgetaucht
+- Wie soll das Projekt weiter gehen: Evtl. Umziehen
+- Abschluss soweit Simon und Ahmad fertig sind
+- Treffen mit Hr. Mayoral am Freitag 9 - 10 (Fahri schreibt Mail)
