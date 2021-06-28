@@ -1,6 +1,6 @@
 # Download Link
 Über die Releases können Sie die APK und die Docker Compose Datei für das Backend herunterladen. Laden Sie den aktuellsten Release herunter.
-![image](uploads/d9653b621de86d683d71422b4b7eec9e/image.png)
+![image](uploads/f241d25f823e9b7b6274ee0ad61f6580/image.png)
 
 # Video
 Sollte das Video nicht embedded abgespielt werden können, muss es zum Ansehen zuvor heruntergeladen und manuell gestartet werden.
