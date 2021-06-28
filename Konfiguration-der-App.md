@@ -1,6 +1,7 @@
 # Konfigurationsvideo
 
 ![Konf_Full](uploads/5e62ecfc547ad516e8f5b675d0b97f8d/Konf_Full.mp4)
+Sollte das Video nicht embedded abgespielt werden können, muss es zum ansehen zuvor heruntergeladen und manuell gestartet werden.
 
 # Textanleitung
 
