@@ -3,7 +3,7 @@
 ![image](uploads/d9653b621de86d683d71422b4b7eec9e/image.png)
 
 # Video
-Videos können in Markdown nicht embedded werden. Das folgende Video können Sie sich nur anschauen, wenn Sie es herunterladen.
+Sollte das Video nicht embedded abgespielt werden können, muss es zum Ansehen zuvor heruntergeladen und manuell gestartet werden.
 
 ![Installationsanleitung-StepUp](uploads/3f9049da7387ab3f2b892449d70ad90d/Installationsanleitung-StepUp.mp4)
 
