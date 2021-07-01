@@ -1,4 +1,5 @@
 # Inhaltsverzeichnis
+- [Walkthrough Video](#walkthrough-video)
 - [Funktionalität des Leistungserbringers](#funktionalität-des-leistungserbringers)
 - [Funktionalität des Patienten](#funktionalität-des-patienten)
 - [Rollenauswahl](#rollenauswahl)
@@ -11,6 +12,11 @@
 - [Gerät erstellen](#gerät-erstellen)
 - [Zusammenfassung erstellen](#zusammenfassung-erstellen)
 
+
+# Walkthrough Video
+
+![Walkthrough_Full](uploads/ffbcf11f7b65fc9e56a1ed8c3a0e166f/Walkthrough_Full.mp4)
+Sollte das Video nicht embedded abgespielt werden können, muss es zum Ansehen zuvor heruntergeladen und manuell gestartet werden.
 
 # Funktionalität des Leistungserbringers
 1. Um die Funktionen des Leistungserbringers nutzen zu können, müssen Sie im Rollenmenü die Option "Leistungserbringer" wählen.
