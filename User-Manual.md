@@ -4,12 +4,12 @@
 - [Funktionalität des Patienten](#funktionalität-des-patienten)
 - [Rollenauswahl](#rollenauswahl)
 - [Patientendaten anzeigen](#patientendaten-anzeigen)
+- [Gerät erstellen](#gerät-erstellen)
 - [Gesundheitsziele erstellen](##gesundheitsziele-erstellen)
 - [Beobachtungen erfassen](#beobachtungen-erfassen)
 - [Gesundheitsziele anzeigen](#gesundheitsziele-anzeigen)
 - [Gesundheitsziele ändern](#gesundheitsziele-ändern)
 - [Beobachtungen anzeigen](#beobachtungen-anzeigen)
-- [Gerät erstellen](#gerät-erstellen)
 - [Zusammenfassung erstellen](#zusammenfassung-erstellen)
 
 
@@ -98,6 +98,24 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 
 ![image](uploads/119afb348e673ebeafde84cef260281b/image.png)
 
+## Gerät erstellen
+
+1. Öffnen Sie das Menü im Hauptmenü und klicken Sie auf "Neues Gerät anlegen".
+
+![image](uploads/59e5e23114c7f0dd942d6b84ff16d380/image.png)
+
+2. Füllen Sie die Eingabefelder aus.
+
+![image](uploads/00ecceca6f10799556547e2e4bc3fa9a/image.png)
+
+3. Nachdem Sie alle Felder ausgefüllt haben, klicken Sie auf "Gerät erstellen".
+
+![image](uploads/d065cd2f14f2db7f0877b32cfea84514/image.png)
+
+4. Nachem das Gerät erfolgreich erstellt wurde, wird eine Erfolgsmeldung angezeigt
+
+![image](uploads/35aeb40ccf7cc66b4ff86b8ac8f8b5af/image.png)
+
 ## Gesundheitsziele erstellen
 
 1. Im Haupmenü den Floating-Button ("Plus"-Symbol) drücken.
@@ -183,24 +201,6 @@ Profil mit Gesundheitszielen und Beobachtungen füllen.
 3. Sobald die Beobachtunge erfolgreich angezeigt wird, erscheint eine Erfolgsmeldung. Es werden nun die Beobachtungen zu dem Gesundheitsziel angezeigt.
 
 ![image](uploads/eb169ec1de87d58d6fcb5abb1d4ab5fe/image.png)
-
-## Gerät erstellen
-
-1. Öffnen Sie das Menü im Hauptmenü und klicken Sie auf "Neues Gerät anlegen".
-
-![image](uploads/59e5e23114c7f0dd942d6b84ff16d380/image.png)
-
-2. Füllen Sie die Eingabefelder aus.
-
-![image](uploads/00ecceca6f10799556547e2e4bc3fa9a/image.png)
-
-3. Nachdem Sie alle Felder ausgefüllt haben, klicken Sie auf "Gerät erstellen".
-
-![image](uploads/d065cd2f14f2db7f0877b32cfea84514/image.png)
-
-4. Nachem das Gerät erfolgreich erstellt wurde, wird eine Erfolgsmeldung angezeigt
-
-![image](uploads/35aeb40ccf7cc66b4ff86b8ac8f8b5af/image.png)
 
 ## Zusammenfassung erstellen
 
