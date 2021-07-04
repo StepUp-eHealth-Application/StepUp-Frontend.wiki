@@ -15,7 +15,7 @@
 
 # Walkthrough Video
 
-![StepUp Walkstrough Video Download](uploads/ffbcf11f7b65fc9e56a1ed8c3a0e166f/Walkthrough_Full.mp4)
+[StepUp Walktrough Video Download](uploads/ffbcf11f7b65fc9e56a1ed8c3a0e166f/Walkthrough_Full.mp4)
 
 # Funktionalität des Leistungserbringers
 1. Um die Funktionen des Leistungserbringers nutzen zu können, müssen Sie im Rollenmenü die Option "Leistungserbringer" wählen.
