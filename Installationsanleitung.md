@@ -5,7 +5,7 @@
 # Video
 Sollte das Video nicht embedded abgespielt werden können, muss es zum Ansehen zuvor heruntergeladen und manuell gestartet werden.
 
-![Installationsanleitung-StepUp](uploads/3f9049da7387ab3f2b892449d70ad90d/Installationsanleitung-StepUp.mp4)
+[StepUp Installation Video](uploads/3f9049da7387ab3f2b892449d70ad90d/Installationsanleitung-StepUp.mp4)
 
 # Schriftliche Anleitung
 
