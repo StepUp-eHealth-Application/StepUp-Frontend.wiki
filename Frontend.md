@@ -9,7 +9,7 @@
 Navigiere in ein Verzeichnis deiner Wahl und klone das Projekt mithilfe folgendes Kommandos:
 
 ```bash
-git clone https://ops.hs-kempten.de/grundlagen-ehealth-2021/g_ehlth_gr1/ehealth_anwendung_fhir1.git
+git clone https://github.com/StepUp-eHealth-Application/StepUp-Frontend.git
 ```
 
 ![image](uploads/0fa2231ff00b353ab408a6585ce86f77/image.png)
